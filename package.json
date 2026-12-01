@@ -1,0 +1,79 @@
+{
+  "name": "dsh-anthropic-skills",
+  "version": "0.1.0",
+  "description": "Anthropic's Agent Skills collection, ported to DeepSeek Harness: document, design, and agent-authoring skills wired to dsh tools.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "skills/**",
+    "README.md",
+    "README.zh.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AlgratX/dsh-anthropic-skills.git"
+  },
+  "homepage": "https://github.com/AlgratX/dsh-anthropic-skills#readme",
+  "bugs": {
+    "url": "https://github.com/AlgratX/dsh-anthropic-skills/issues"
+  },
+  "author": {
+    "name": "AlgratX",
+    "url": "https://github.com/AlgratX"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "anthropic-skills",
+    "skills",
+    "docx",
+    "pptx",
+    "xlsx",
+    "pdf"
+  ],
+  "license": "Apache-2.0",
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "anthropicSkills": {
+    "upstreamVersion": "main",
+    "upstreamRepository": "https://github.com/anthropics/skills",
+    "upstreamLicense": "Apache-2.0",
+    "included": [
+      "algorithmic-art",
+      "brand-guidelines",
+      "canvas-design",
+      "discernment-nudge",
+      "doc-coauthoring",
+      "docx",
+      "frontend-design",
+      "internal-comms",
+      "mcp-builder",
+      "pdf",
+      "pptx",
+      "skill-creator",
+      "slack-gif-creator",
+      "theme-factory",
+      "webapp-testing",
+      "xlsx"
+    ],
+    "local": ["humanizer"],
+    "excluded": ["academy-guide", "claude-api", "web-artifacts-builder"]
+  }
+}

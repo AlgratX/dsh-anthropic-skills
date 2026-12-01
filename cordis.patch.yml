@@ -1,0 +1,3 @@
+- insert:
+    - id: anthropic-skills
+      name: dsh-anthropic-skills

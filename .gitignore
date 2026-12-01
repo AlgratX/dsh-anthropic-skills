@@ -1,0 +1,7 @@
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# Source archives kept beside the package, not shipped in it.
+*.zip

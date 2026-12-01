@@ -1,0 +1,40 @@
+# NOTICE
+
+dsh-anthropic-skills
+Copyright 2026 AlgratX
+
+This product includes skills from the Anthropic Agent Skills collection.
+
+## Upstream
+
+- Project: Anthropic Agent Skills
+- Repository: https://github.com/anthropics/skills
+- Copyright 2026 Anthropic, PBC.
+- License: Apache License 2.0 (see `LICENSE` and each skill's `LICENSE.txt`)
+
+Sixteen skills are vendored from that repository and adapted for DeepSeek
+Harness. The adaptations are limited to naming, tool vocabulary, brand tokens,
+and the two evaluation scripts noted below; the instructional content is
+otherwise the upstream text.
+
+## Local additions
+
+- `humanizer` is not part of the upstream collection. It is carried here from
+  the dsh-superpowers project.
+
+## Third-party components
+
+Several skills ship scripts that depend on third-party software. Those
+components remain under their own licenses, reproduced in the upstream
+`THIRD_PARTY_NOTICES.md` (BSD 2-Clause, GPL-3.0, MIT-CMU/HPND, SIL Open Font
+License 1.1). The font files under `skills/canvas-design/canvas-fonts/` are
+distributed under the SIL Open Font License 1.1.
+
+## Changes to upstream scripts
+
+- `skills/mcp-builder/scripts/evaluation.py` no longer imports the Anthropic
+  SDK. It posts the same request and reads the same response shape through the
+  DeepSeek Harness model gateway, so the evaluation harness keeps working
+  without an Anthropic API key.
+- `skills/skill-creator/scripts/run_eval.py` and `improve_description.py` drive
+  `dsh headless` instead of the Claude Code CLI.
